@@ -6,6 +6,7 @@ The platform described in this report has the following characteristics:
 4. Query the blockchain for active voting statistics.
 * The platform manages new votings and votes with a smart contract that applies business logic to the decisions that are made, with no need for a central authority.
 The platform adds the new organization automatically when the voting finishes.
+
 The platform consists of two basic components:
 * Web Interface: The web interface is the part that users interact with. It comes with easy to understand ui elements for voting and querying and communicates with the backend system via NodeJS code implemented in the background. The web interface comes with the pages described in Table 1 bellow.
 1. index.html: Selection of the voting addition of the vote page of the platform.

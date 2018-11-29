@@ -10,4 +10,4 @@ Also, there is a process for new votings creation, where users navigate to the V
 2.A new transaction is generated automatically using the NodeJS API which states the characteristics of the new voting.
 3.Now, users that want to vote for this voting, navigate to the vote page of the platform and select the new option from the drop-down menu of the available votings.
 
-![Figure 1: The flow of the processes taking place in the voting platform by different organizations of the consortium.](https://ibb.co/JxXyyCY)
+![Figure 1: The flow of the processes taking place in the voting platform by different organizations of the consortium.](https://i.ibb.co/28Xss5z/hyper-diag.jpg)

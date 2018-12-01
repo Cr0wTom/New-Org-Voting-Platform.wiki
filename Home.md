@@ -1,5 +1,5 @@
 # Purpose
-The purpose of this document is to describe the exact specifications of the Hyperledger voting platform developed under the Horizon 2020 programme, PTwist, in order to support and expand the capabilities of the system.
+The purpose of this wiki is to describe the exact specifications of the Hyperledger voting platform developed under the Horizon 2020 programme, named PTwist, in order to support and expand the capabilities of the system.
 
 # Project Scope
 This project includes decentralized voting capabilities to support the decentralized addition of new organizations in the final Plastic Twist network. It uses the blockchain technology to exploit its capabilities and the Hyperledger Fabric framework, to be easily applicable to the initial system created by Almerys. The voting system was developed with several aspects in mind, including:
